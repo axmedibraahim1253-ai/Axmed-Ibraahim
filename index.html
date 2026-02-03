@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+    <link rel="stylesheet" href="page.css">
+    <script src="page.js"></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Register</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <main class="container">
+        <h1>User Registration</h1>
+
+        <div class="card">
+            <form>
+
+                <label>Full Name</label>
+                <input type="text" name="fullname" placeholder="Enter full name">
+
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter email">
+
+                <label>Country</label>
+                <select name="country">
+                    <option>Select country</option>
+                    <option>Somalia</option>
+                    <option>Kenya</option>
+                    <option>Ethiopia</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Age</label>
+                <input type="number" name="age" placeholder="Enter age">
+
+                <label>Password</label>
+                <input type="password" name="password" placeholder="Create password">
+
+                <label>Confirm Password</label>
+                <input type="password" name="confirm" placeholder="Confirm password">
+
+                <label>Account Type</label>
+                <div class="radio-group">
+                    <input type="radio" name="type"> Standard
+                    <input type="radio" name="type"> Premium
+                </div>
+
+                <div class="checkbox">
+                    <input type="checkbox">
+                    <span>I accept the user agreement</span>
+                </div>
+
+                <button type="submit">Register Now</button>
+
+            </form>
+        </div>
+
+        <p class="login-text">
+            Already have an account? <a href="#">Login</a>
+        </p>
+    </main>
+
+</body>
+</html>

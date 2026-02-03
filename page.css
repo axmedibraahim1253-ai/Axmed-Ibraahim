@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1f2a44;
+    padding: 12px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* MAIN */
+.container {
+    padding: 20px;
+}
+
+.container h1 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    max-width: 350px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card label {
+    font-size: 13px;
+    margin-top: 10px;
+    display: block;
+}
+
+.card input,
+.card select {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* RADIO */
+.radio-group {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.radio-group input {
+    margin-right: 5px;
+}
+
+/* CHECKBOX */
+.checkbox {
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+/* BUTTON */
+.card button {
+    width: 100%;
+    padding: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #1e4fd6;
+}
+
+/* LOGIN TEXT */
+.login-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.login-text a {
+    color: #2563eb;
+    text-decoration: none;
+}
